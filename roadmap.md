@@ -31,3 +31,7 @@
 - [x] Dodać kompaktowy baner PL/EN na wskazanych stronach lokalizacji, szkoleń i doradztwa.
 - [x] Dodać tekst baneru do prerenderu, nie zmieniając metadanych, i uruchomić testy SEO.
 - [x] Sprawdzić stronę miasta i szkolenia na desktopie oraz telefonie; bez publikacji.
+
+# Trzy nowe aktualności (2026-12-03)
+- [x] Okładki tekstowe i trzy opublikowane wpisy (Łobez, Czaplinek, Debiut Jeżewo/OpenChess).
+- [x] Pełny build z kontrolą SEO (kod 0, 400 stron, 399 przekierowań); strony, przekierowania i mapy witryny sprawdzone; bez publikacji.
