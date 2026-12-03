@@ -35,3 +35,5 @@
 # Trzy nowe aktualności (2026-12-03)
 - [x] Okładki tekstowe i trzy opublikowane wpisy (Łobez, Czaplinek, Debiut Jeżewo/OpenChess).
 - [x] Pełny build z kontrolą SEO (kod 0, 400 stron, 399 przekierowań); strony, przekierowania i mapy witryny sprawdzone; bez publikacji.
+
+2026-12-03: zróżnicowane daty publikacji 3 najnowszych aktualności (rebuild prerenderu)
