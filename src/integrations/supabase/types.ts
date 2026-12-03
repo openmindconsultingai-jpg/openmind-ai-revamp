@@ -36,6 +36,7 @@ export type Database = {
           source_url: string
           timeline: string
         }
+        ComputedFields: never
         Insert: {
           budget_range?: string
           client_id?: string
@@ -86,6 +87,7 @@ export type Database = {
           created_at: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           client_identifier: string
           created_at?: string
@@ -111,6 +113,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           booking_date: string
           booking_time: string
@@ -144,6 +147,7 @@ export type Database = {
           session_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -166,6 +170,7 @@ export type Database = {
           id: string
           role: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           conversation_id: string
@@ -206,6 +211,7 @@ export type Database = {
           title_en: string | null
           title_pl: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           content_en?: string | null
@@ -244,6 +250,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
