@@ -27,24 +27,10 @@ export const fundingLanding = {
     disclaimer:
       'Kalkulator pokazuje najwyższy możliwy udział dofinansowania. O przyznaniu i wysokości środków decyduje urząd pracy.',
   },
-  paths: {
-    heading: 'Dwie ścieżki dofinansowania',
-    items: [
-      {
-        label: 'KFS',
-        title: 'Krajowy Fundusz Szkoleniowy',
-        rate: 'do 90% lub do 70%',
-        text:
-          'Do 90% kosztów dla pracodawców zatrudniających do 9 osób, także bez pracowników, i do 70% dla większych. Wniosek składasz elektronicznie do powiatowego urzędu pracy właściwego dla siedziby firmy. Terminy naborów każdy urząd ustala osobno. Wsparcie z KFS to pomoc de minimis.',
-      },
-      {
-        label: 'BUR',
-        title: 'Baza Usług Rozwojowych w regionie',
-        rate: 'zwykle 50-80%',
-        text:
-          'Dofinansowanie przez Bazę Usług Rozwojowych z regionalnych programów Fundusze Europejskie 2021-2027. Zwykle od 50 do 80%, zależnie od województwa i operatora. Pomożemy sprawdzić, jakie zasady obowiązują w Twoim regionie.',
-      },
-    ],
+  howItWorks: {
+    heading: 'Jak działa KFS',
+    text:
+      'Wniosek składa pracodawca do powiatowego urzędu pracy. Do 90% kosztów dla firm do 9 osób, do 70% dla większych. Realizator musi być wpisany do BUR, a my jesteśmy.',
   },
   steps: {
     heading: '5 kroków do dofinansowania z KFS',
@@ -77,7 +63,7 @@ export const fundingLanding = {
     ],
   },
   trainings: {
-    heading: 'Szkolenia, które możesz zgłosić do dofinansowania',
+    heading: 'Szkolenia, które możemy zrealizować z dofinansowaniem KFS',
     intro:
       'Każdy program dopasowujemy do branży i zadań zespołu. O tym, czy szkolenie zostanie objęte wsparciem, decyduje urząd pracy.',
     items: [
@@ -124,7 +110,7 @@ export const fundingLanding = {
       },
       {
         q: 'Ile dofinansowania mogę dostać?',
-        a: 'Z KFS do 90% kosztów szkolenia, jeśli zatrudniasz do 9 osób, i do 70% w większych firmach. W drugiej ścieżce, przez Bazę Usług Rozwojowych z programów regionalnych, zwykle od 50 do 80%, zależnie od województwa i operatora. O przyznaniu i wysokości wsparcia decyduje urząd pracy lub operator regionalny.',
+        a: 'Z KFS do 90% kosztów szkolenia, jeśli zatrudniasz do 9 osób, i do 70% w większych firmach. O przyznaniu i wysokości wsparcia decyduje urząd pracy.',
       },
       {
         q: 'Czy jednoosobowa działalność bez pracowników może skorzystać z KFS?',
@@ -135,7 +121,7 @@ export const fundingLanding = {
         a: 'Terminy ustala każdy powiatowy urząd pracy osobno. Pierwsze nabory na 2027 rok zwykle ruszają na początku roku, a środki szybko się kończą, dlatego warto przygotować wniosek wcześniej.',
       },
       {
-        q: 'Czy szkolenie online kwalifikuje się do dofinansowania?',
+        q: 'Czy szkolenie online może być dofinansowane z KFS?',
         a: 'To zależy od urzędu pracy. Każdy urząd określa własne zasady naboru, dlatego formę szkolenia warto potwierdzić przed złożeniem wniosku. Prowadzimy szkolenia stacjonarnie i online, więc dopasujemy formę do wymagań urzędu.',
       },
       {
@@ -148,7 +134,11 @@ export const fundingLanding = {
       },
       {
         q: 'Czy pomożecie zdobyć dofinansowanie?',
-        a: 'Tak. Bezpłatnie sprawdzimy, z jakiego programu i w jakiej wysokości możesz skorzystać, wskażemy szkolenie zgodne z priorytetem AI i jako firma wpisana do BUR zrealizujemy je. Sam wniosek składa pracodawca do urzędu pracy.',
+        a: 'Tak. Bezpłatnie sprawdzimy, z jakiego programu i w jakiej wysokości możesz skorzystać, wskażemy właściwy urząd pracy i dopasujemy szkolenie do priorytetu AI. Wniosek składa pracodawca, a o przyznaniu środków decyduje urząd pracy.',
+      },
+      {
+        q: 'Kto nie może skorzystać?',
+        a: 'Dofinansowania nie otrzymasz na szkolenie od firmy powiązanej z Tobą kapitałowo lub osobowo. Szkolenia finansowanego z KFS nie można też rozpocząć przed podpisaniem umowy z urzędem.',
       },
     ],
   },
@@ -157,7 +147,7 @@ export const fundingLanding = {
     text: 'Napisz lub zadzwoń. Rozmowa jest bezpłatna i do niczego nie zobowiązuje.',
   },
   note:
-    'O przyznaniu środków decyduje urząd pracy lub operator regionalny. Informacje zgodne ze stanem prawnym na grudzień 2026.',
+    'O przyznaniu środków decyduje urząd pracy. Informacje zgodne ze stanem prawnym na grudzień 2026.',
   sourceLabel: 'Priorytety KFS 2027 na psz.praca.gov.pl',
 } as const;
 

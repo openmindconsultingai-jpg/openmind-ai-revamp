@@ -46,3 +46,4 @@
 - [x] Strony szkoleń: title/description i box KFS pod hero.
 - [x] Aktualność kfs-2027-szkolenia-ai-dofinansowanie z okładką.
 - [x] Prerender, mapy strony, build i kontrola SEO; bez publikacji.
+- [x] Korekta: tylko KFS, usunięte treści i banery o dofinansowaniu regionalnym przez BUR.

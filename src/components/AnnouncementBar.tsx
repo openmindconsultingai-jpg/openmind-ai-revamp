@@ -55,12 +55,12 @@ const AnnouncementBar = () => {
         className="block min-w-0 flex-1 truncate px-4 text-center text-xs font-medium sm:text-sm"
       >
         <span className="sm:hidden">
-          {pl ? 'KFS 2027: do 90% na szkolenia AI. Sprawdź →' : 'KFS 2027: up to 90% for AI training →'}
+          {pl ? 'KFS 2027: szkolenia AI nawet do 90% →' : 'KFS 2027: AI training, up to 90% →'}
         </span>
         <span className="hidden sm:inline">
           {pl
-            ? 'KFS 2027: szkolenia AI nawet w 90% opłacone z dofinansowania. Sprawdź, ile dostaniesz →'
-            : 'KFS 2027: AI training up to 90% covered by funding. Check how much you can get →'}
+            ? 'KFS 2027: szkolenia AI z dofinansowaniem nawet do 90%. Sprawdź, ile możesz dostać →'
+            : 'KFS 2027: AI training with funding of up to 90%. Check how much you can get →'}
         </span>
       </Link>
       <button

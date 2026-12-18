@@ -210,20 +210,13 @@ const FundingLanding = () => {
             <FundingCalculator />
           </section>
 
-          {/* Two paths */}
+          {/* How KFS works */}
           <section className="fx-trace fx-trace-offset">
-            <SectionHeading text={copy.paths.heading} />
-            <div className="grid gap-5 md:grid-cols-2">
-              {copy.paths.items.map((item) => (
-                <div key={item.label} className="fx-card fx-reveal p-6 md:p-7">
-                  <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-primary">{item.label}</p>
-                  <h3 className="mt-2 font-heading text-xl font-semibold text-foreground md:text-2xl">{item.title}</h3>
-                  <p className="mt-2 font-heading text-2xl text-primary md:text-3xl">{item.rate}</p>
-                  <p className="mt-4 font-sans text-sm leading-relaxed text-muted-foreground md:text-base" style={prose}>
-                    {item.text}
-                  </p>
-                </div>
-              ))}
+            <SectionHeading text={copy.howItWorks.heading} />
+            <div className="fx-card fx-reveal p-6 md:p-7">
+              <p className="font-sans text-base leading-relaxed text-foreground/85 md:text-lg" style={prose}>
+                {copy.howItWorks.text}
+              </p>
             </div>
           </section>
 

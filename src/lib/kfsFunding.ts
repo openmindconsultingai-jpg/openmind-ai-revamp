@@ -35,7 +35,7 @@ export const isKfsTrainingSlug = (slug: string): boolean => slug.startsWith('szk
 
 export const KFS_TRAINING_BOX = {
   heading: 'To szkolenie można sfinansować nawet w 90% z KFS',
-  body: 'Pracodawcy zatrudniający do 9 osób mogą otrzymać do 90% kosztów, więksi do 70%. Jesteśmy w Bazie Usług Rozwojowych PARP. O przyznaniu środków decyduje urząd pracy.',
+  body: 'Pracodawcy zatrudniający do 9 osób mogą otrzymać do 90% kosztów, więksi do 70%. Wniosek składa pracodawca do powiatowego urzędu pracy. Jesteśmy w Bazie Usług Rozwojowych PARP. O przyznaniu środków decyduje urząd pracy.',
   cta: 'Sprawdź, ile dostaniesz',
 } as const;
 

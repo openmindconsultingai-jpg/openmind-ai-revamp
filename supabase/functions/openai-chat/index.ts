@@ -73,12 +73,12 @@ BAZA WIEDZY — OPENMIND AI CONSULTING
    - Sklepy (Shopify) z automatyzacjami
    - Landing pages konwertujące + integracja z CRM
 
-● CERTYFIKAT ISO 9001 I DOFINANSOWANIE (BUR / PARP)
+● CERTYFIKAT ISO 9001 I DOFINANSOWANIE Z KFS
 - OpenMind AI Consulting posiada certyfikat ISO 9001 (system zarządzania jakością): powtarzalne, udokumentowane procesy szkoleń, audytów i wdrożeń AI, kontrola jakości i dbałość o bezpieczeństwo danych klienta.
 - Jesteśmy wpisani do Bazy Usług Rozwojowych (BUR) prowadzonej przez Polską Agencję Rozwoju Przedsiębiorczości (PARP).
-- Dzięki temu firmy (zwłaszcza MŚP) mogą uzyskać dofinansowanie naszych szkoleń i usług doradczych — nawet do 80% wartości — ze środków regionalnych programów Fundusze Europejskie 2021–2027, przez operatora regionalnego w swoim województwie.
-- Wysokość wsparcia (zwykle 50–80%) zależy od województwa, wielkości firmy i grupy uczestników; dokładne warunki ustala operator regionalny. Nie obiecuj konkretnej kwoty.
-- Jak skorzystać: 1) firma zakłada konto w BUR (uslugirozwojowe.parp.gov.pl), 2) składa wniosek do operatora regionalnego i podpisuje umowę wsparcia, 3) zapisuje się na naszą usługę w BUR, 4) po realizacji rozlicza usługę z operatorem. Pomagamy przejść przez cały proces — zaproś do kontaktu (/contact).
+- Szkolenia AI można sfinansować z Krajowego Funduszu Szkoleniowego (KFS). AI jest w priorytetach KFS na 2027 rok. Pułap to do 90% kosztów dla pracodawców zatrudniających do 9 osób i do 70% dla większych. Szkolenia z KFS może prowadzić wyłącznie firma wpisana do BUR, a my jesteśmy.
+- Wniosek składa pracodawca do powiatowego urzędu pracy właściwego dla siedziby firmy. O przyznaniu środków decyduje urząd pracy. Szkolenie można rozpocząć dopiero po podpisaniu umowy z urzędem. Nie obiecuj konkretnej kwoty i nigdy nie pisz, że dofinansowanie jest gwarantowane.
+- Nie oferujemy dofinansowania regionalnego przez BUR (PSF, operatorzy regionalni) i nie mamy jeszcze opublikowanych usług w BUR. Nie przygotowujemy wniosków. Bezpłatnie sprawdzimy, w jakiej wysokości firma może skorzystać z KFS: /szkolenia-ai-z-dofinansowaniem lub /contact.
 
 ● PROCES WSPÓŁPRACY
 1. Bezpłatna konsultacja (formularz /contact lub kalendarz /contact → BookingModal)

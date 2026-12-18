@@ -340,20 +340,20 @@ export default function ScrollVideoHero() {
           }}
         >
           <p className="mb-4 inline-flex items-center rounded-full border border-primary/60 bg-background/70 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.08em] text-primary sm:text-xs md:px-4">
-            {isPl ? "Nabory KFS 2027 · do 90% dofinansowania" : "KFS 2027 calls · up to 90% funding"}
+            {isPl ? "KFS 2027 · Jesteśmy w Bazie Usług Rozwojowych PARP" : "KFS 2027 · Listed in the PARP Development Services Database"}
           </p>
           <h1 className="film-caption-title max-w-4xl font-heading text-3xl text-foreground [text-shadow:0_2px_12px_hsl(var(--background)),0_1px_3px_hsl(var(--background))] sm:text-4xl md:text-6xl">
             <DecodeCaption accentLast active={introOpacity > 0} text={noWidows(
               isPl
-                ? "Szkolenia AI, za które zapłaci państwo. Nawet 90% z KFS 2027"
-                : "AI training paid for by the state. Up to 90% from KFS 2027"
+                ? "Szkolenia AI dla Twojej firmy z dofinansowaniem nawet do 90%"
+                : "AI training for your company with funding of up to 90%"
             )} />
           </h1>
           <p className="mt-3 max-w-2xl text-left text-sm leading-relaxed text-foreground/[.9] [text-shadow:0_2px_10px_hsl(var(--background)),0_1px_2px_hsl(var(--background))] sm:text-base md:mt-4 md:text-lg">
             {noWidows(
               isPl
-                ? "Wdrożenia i szkolenia AI dla firm, szkół i urzędów w całej Polsce. Jesteśmy w Bazie Usług Rozwojowych PARP i mamy certyfikat ISO 9001."
-                : "AI implementations and training for companies, schools and public offices across Poland. We are listed in the PARP Development Services Database (BUR) and hold ISO 9001."
+                ? "AI jest w priorytetach Krajowego Funduszu Szkoleniowego na 2027 rok. Jako firma wpisana do BUR możemy prowadzić szkolenia finansowane z KFS. Sprawdzimy bezpłatnie, w jakiej wysokości możesz skorzystać."
+                : "AI is among the priorities of the National Training Fund (KFS) for 2027. As a company listed in the BUR database, we can deliver training financed from KFS. We will check free of charge how much you can get."
             )}
           </p>
           <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-4 md:mt-7">

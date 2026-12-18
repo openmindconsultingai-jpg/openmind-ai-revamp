@@ -11,7 +11,6 @@ import { cleanPagePath, pageUrl, normalizeStructuredUrls, RETIRED_ADVISOR } from
 import { validateSeoOutput } from './seo-validation';
 import { renderSitemap, renderSitemapIndex, sitemapEntries } from './sitemap';
 import { buildNewsPage, fetchPublishedNews, type PublishedNews } from './news-prerender';
-import { fundingBannerPrerender } from './funding-banner-prerender';
 import { fundingLandingMeta, kfsTrainingBoxPrerender, cityFundingPrerender } from './funding-landing-prerender';
 import { FUNDING_PATH } from '../src/lib/kfsFunding';
 import path from 'node:path';
@@ -91,8 +90,8 @@ const STATIC_META: Record<string, Meta> = {
   '/': {
     title: 'Szkolenia AI z dofinansowaniem do 90% i wdrożenia AI | OpenMind',
     description: 'Szkolenia AI z dofinansowaniem KFS do 90% i wdrożenia AI dla firm. Jesteśmy w BUR PARP, mamy ISO 9001. Umów bezpłatną konsultację.',
-    h1: 'Szkolenia AI, za które zapłaci państwo. Nawet 90% z KFS 2027',
-    body: `<p><strong>Nabory KFS 2027 · do 90% dofinansowania</strong></p><p>Wdrożenia i szkolenia AI dla firm, szkół i urzędów w całej Polsce. Jesteśmy w Bazie Usług Rozwojowych PARP i mamy certyfikat ISO 9001.</p><p><a href="${FUNDING_PATH}">Sprawdź swoje dofinansowanie</a> <a href="/contact">Porozmawiajmy o Twojej firmie</a></p>`,
+    h1: 'Szkolenia AI dla Twojej firmy z dofinansowaniem nawet do 90%',
+    body: `<p><strong>KFS 2027 · Jesteśmy w Bazie Usług Rozwojowych PARP</strong></p><p>AI jest w priorytetach Krajowego Funduszu Szkoleniowego na 2027 rok. Jako firma wpisana do BUR możemy prowadzić szkolenia finansowane z KFS. Sprawdzimy bezpłatnie, w jakiej wysokości możesz skorzystać.</p><p><a href="${FUNDING_PATH}">Sprawdź swoje dofinansowanie</a> <a href="/contact">Porozmawiajmy o Twojej firmie</a></p>`,
   },
   '/services': {
     title: 'Usługi AI – Konsulting, Szkolenia, Wdrożenia, Automatyzacja | OpenMind AI',
@@ -894,7 +893,6 @@ function buildHtml(routePath: string, meta: Meta): string {
   // Match the entire <div id="root">...</div> block (non-greedy, first occurrence).
   const newRoot =
     `<div id="root">\n` +
-    `      ${fundingBannerPrerender(routePath)}\n` +
     (article
       ? `      <article class="prerender-news"><h1>${esc(meta.h1)}</h1>\n${meta.body}\n</article>\n`
       : `      <h1>${meta.h1}</h1>\n      ${kfsTrainingBoxPrerender(routePath)}\n      ${meta.body}\n`) +
