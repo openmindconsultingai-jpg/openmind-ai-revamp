@@ -10,13 +10,25 @@ import { buildNewsPage, fetchPublishedNews } from './news-prerender';
 import { fundingLandingMeta, kfsTrainingBoxPrerender, cityFundingPrerender } from './funding-landing-prerender';
 
 test('funding copy offers KFS only, with no regional BUR funding', () => {
-  const banned = /regionaln|PSF|operator|80%|50-80|zapłaci państwo/i;
+  const banned = /regionaln|PSF|80%|50-80|zapłaci państwo/i;
   const landing = fundingLandingMeta();
   assert.doesNotMatch(JSON.stringify(landing.meta), banned);
   assert.doesNotMatch(cityFundingPrerender({ name: 'Łódź', locative: 'Łodzi', genitive: 'Łodzi' }), banned);
   assert.doesNotMatch(kfsTrainingBoxPrerender('/szkolenia-ai'), banned);
   assert.match(landing.meta.body, /<h2>Jak działa KFS<\/h2>/);
   assert.match(landing.meta.body, /Kto nie może skorzystać\?/);
+});
+
+test('city and service copy mentions no implementation grants or grant paperwork', () => {
+  const banned = /\bFENG\b|\bKPO\b|\bKSOW\b|programy regionalne|regional programs|dokumentacji projektowej pod dofinansowanie|aplikowania o dotacje|pod dotację/;
+  const dirs = ['src/data/cityContent', 'src/data/services'];
+  for (const dir of dirs) {
+    for (const file of fs.readdirSync(dir)) {
+      assert.doesNotMatch(fs.readFileSync(path.join(dir, file), 'utf8'), banned, file);
+    }
+  }
+  const legnica = fs.readFileSync('src/data/cityContent/dolnoslaskie.ts', 'utf8');
+  assert.match(legnica, /Tak, także w Legnicy\. Jesteśmy w Bazie Usług Rozwojowych \(BUR\) PARP/);
 });
 
 test('Nysa canonical uses the www domain and no HTML suffix', () => {

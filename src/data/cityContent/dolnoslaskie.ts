@@ -154,9 +154,9 @@ export const dolnoslaskieCities: MiastoData[] = [
           "Dla firm z Legnicy najczęściej prowadzimy szkolenia wprowadzające z najlepszych narzędzi AI na rynku dla działów administracyjnych, szkolenia z automatyzacji dokumentów dla księgowości oraz warsztaty z analizy danych przy pomocy AI dla działów kontrolingu.",
       },
       {
-        pytanie: "Czy można wdrożyć AI z dofinansowaniem unijnym w Legnicy?",
+        pytanie: "Czy w Legnicy można uzyskać dofinansowanie?",
         odpowiedz:
-          "Tak, w 2026 roku dostępne są programy regionalne dla Dolnego Śląska wspierające cyfrową transformację MŚP, w tym wdrożenia AI. Pomagamy klientom w przygotowaniu dokumentacji projektowej pod dofinansowanie, choć sam proces aplikacji prowadzą wyspecjalizowane firmy doradcze.",
+          "Tak, także w Legnicy. Jesteśmy w Bazie Usług Rozwojowych (BUR) PARP, a szkolenia z dofinansowaniem może prowadzić tylko firma wpisana do BUR. Pomagamy zdobyć dofinansowanie u operatora lub w urzędzie pracy: bezpłatnie sprawdzimy, z jakiego programu możesz skorzystać. O przyznaniu środków decyduje operator lub urząd.",
       },
     ],
       en: {
@@ -168,7 +168,7 @@ export const dolnoslaskieCities: MiastoData[] = [
       faq: [
         { question: "Can AI support companies associated with KGHM in Legnica?", answer: "Yes, AI is used by many subcontractors and partners of KGHM — from automating technical documentation, through analyzing sensor data, to chatbots for handling internal health and safety and technical inquiries. Implementations must comply with the security policies of the mining sector." },
         { question: "What AI training do you recommend for companies in Legnica?", answer: "For companies in Legnica, we most often conduct introductory training on the best AI tools on the market for administrative departments, training on document automation for accounting, and workshops on data analysis using AI for controlling departments." },
-        { question: "Is it possible to implement AI with EU funding in Legnica?", answer: "Yes, in 2026, regional programs for Lower Silesia will be available to support the digital transformation of SMEs, including AI implementations. We assist clients in preparing project documentation for funding, although the application process itself is handled by specialized consulting firms." }
+        { question: "Can I get funding in Legnica?", answer: "Yes, also in Legnica. We are listed in the PARP Development Services Database (BUR), and only a company listed in BUR can deliver funded training. We help you obtain the funding from the operator or the labour office: we will check free of charge which programme you can use. The operator or the office decides whether funding is granted." }
       ],
     },
   },

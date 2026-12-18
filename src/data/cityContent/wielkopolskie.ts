@@ -156,7 +156,7 @@ export const wielkopolskieCities: MiastoData[] = [
       {
         pytanie: "Czy firmy związane z transformacją energetyczną mają specjalne potrzeby AI?",
         odpowiedz:
-          "Tak — firmy przechodzące transformację energetyczną (od węgla do OZE) potrzebują wsparcia w zarządzaniu zmianą, analizie dokumentacji regulacyjnej (przepisy UE, polityka klimatyczna), obsłudze wniosków o dofinansowanie, szkoleniu pracowników w nowych technologiach. AI wspiera wszystkie te obszary, szczególnie analizę dokumentów i generowanie raportów.",
+          "Tak — firmy przechodzące transformację energetyczną (od węgla do OZE) potrzebują wsparcia w zarządzaniu zmianą, analizie dokumentacji regulacyjnej (przepisy UE, polityka klimatyczna), szkoleniu pracowników w nowych technologiach. AI wspiera wszystkie te obszary, szczególnie analizę dokumentów i generowanie raportów.",
       },
     ],
       en: {
@@ -168,7 +168,7 @@ export const wielkopolskieCities: MiastoData[] = [
       faq: [
         { question: "How does AI support energy sector companies in Konin?", answer: "Subcontractors in the energy sector (related to ZE PAK and energy transformation) primarily benefit from: automation of tender offer preparation, generation of technical documentation, report analysis, and handling B2B correspondence. For this sector, enterprise tools with full data control are crucial due to obligations to the main client." },
         { question: "How can logistics companies on the A2 motorway utilize AI?", answer: "Logistics companies on the A2 primarily implement AI for: automatic reading and generation of documents (CMR, invoices), supporting drivers in several languages (Polish, German, Ukrainian, English), optimizing route planning, and analyzing transport data. A typical pilot: PLN 15-40k, full implementation: PLN 60-200k. ROI in 4-8 months." },
-        { question: "Do companies involved in energy transformation have special AI needs?", answer: "Yes – companies undergoing energy transformation (from coal to RES) need support in change management, analysis of regulatory documentation (EU regulations, climate policy), handling grant applications, and training employees in new technologies. AI supports all these areas, especially document analysis and report generation." }
+        { question: "Do companies involved in energy transformation have special AI needs?", answer: "Yes – companies undergoing energy transformation (from coal to RES) need support in change management, analysis of regulatory documentation (EU regulations, climate policy), and training employees in new technologies. AI supports all these areas, especially document analysis and report generation." }
       ],
     },
   },
@@ -643,7 +643,7 @@ export const wielkopolskieCities: MiastoData[] = [
       "handel regionalny",
     ],
     wyzwaniaAI:
-      "W Turku typowe obszary zastosowania AI to firmy produkcyjne, firmy związane z transformacją po górnictwie (dokumentacja projektów, wnioski UE), lokalne firmy handlowe oraz MŚP. OpenMind AI oferuje wdrożenia i szkolenia dla firm z Turku.",
+      "W Turku typowe obszary zastosowania AI to firmy produkcyjne, firmy związane z transformacją po górnictwie (dokumentacja projektów), lokalne firmy handlowe oraz MŚP. OpenMind AI oferuje wdrożenia i szkolenia dla firm z Turku.",
     lokalneKeywordy: [
       "wdrożenie AI Turek",
       "szkolenia ChatGPT Turek",
@@ -659,7 +659,7 @@ export const wielkopolskieCities: MiastoData[] = [
       {
         pytanie: "Jak AI wspiera firmy z Turku w transformacji regionu?",
         odpowiedz:
-          "Firmy przechodzące transformację po wygaszaniu KWB Adamów zyskują na: analizie dokumentacji regulacyjnej, obsłudze wniosków o dofinansowanie (Fundusz Sprawiedliwej Transformacji), szkoleniu pracowników, zarządzaniu zmianą. AI wspiera wszystkie te obszary, szczególnie analizę dokumentów i generowanie raportów.",
+          "Firmy przechodzące transformację po wygaszaniu KWB Adamów zyskują na: analizie dokumentacji regulacyjnej, szkoleniu pracowników, zarządzaniu zmianą. AI wspiera wszystkie te obszary, szczególnie analizę dokumentów i generowanie raportów.",
       },
       {
         pytanie: "Ile kosztuje wdrożenie AI dla firmy z Turku?",
@@ -675,11 +675,11 @@ export const wielkopolskieCities: MiastoData[] = [
       en: {
       opisGospodarki: "Turek is a district town in the eastern part of the Greater Poland Voivodeship, historically associated with the textile industry and brown coal mining (KWB Adamów). Currently, the town's economy is undergoing transformation after the closure of the mine, relying on manufacturing, agriculture, and trade and services.",
       branzeKluczowe: ["industrial production", "post-mining transformation", "agriculture and processing", "regional trade"],
-      wyzwaniaAI: "In Turek, typical areas for AI application include manufacturing companies, companies involved in post-mining transformation (project documentation, EU applications), local trading companies, and SMEs. OpenMind AI offers implementations and training for companies in Turek.",
+      wyzwaniaAI: "In Turek, typical areas for AI application include manufacturing companies, companies involved in post-mining transformation (project documentation), local trading companies, and SMEs. OpenMind AI offers implementations and training for companies in Turek.",
       czasDojazdu: "Turek is served online from Konin (travel time approx. 40 min) or Poznań (approx. 1.5 hours). On-site visits for larger projects.",
       przykladZastosowania: "Example implementation scenario: for a Turek-based manufacturing company, AI can be implemented to automate the generation of commercial offers and handle customer inquiries, significantly saving time for the sales department.",
       faq: [
-        { question: "How does AI support companies in Turek during the regional transformation?", answer: "Companies undergoing transformation after the closure of KWB Adamów benefit from: analysis of regulatory documentation, handling funding applications (Just Transition Fund), employee training, and change management. AI supports all these areas, especially document analysis and report generation." },
+        { question: "How does AI support companies in Turek during the regional transformation?", answer: "Companies undergoing transformation after the closure of KWB Adamów benefit from: analysis of regulatory documentation, employee training, and change management. AI supports all these areas, especially document analysis and report generation." },
         { question: "How much does AI implementation cost for a company in Turek?", answer: "For a small company: one-day training PLN 3,000-5,000, tool configuration PLN 3,000-8,000, licenses PLN 300-600/month. Total start-up cost: PLN 6,000-13,000 + PLN 400/month." },
         { question: "How to start without traveling to Poznań?", answer: "We recommend online training – 3-4 hours of intensive live workshops plus a week of support. Cost: PLN 1,500-3,000. No travel required." }
       ],

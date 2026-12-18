@@ -643,7 +643,7 @@ export const lodzkieCities: MiastoData[] = [
       "transformacja energetyczna",
     ],
     wyzwaniaAI:
-      "W Bełchatowie typowe obszary zastosowania AI to firmy podwykonawcze sektora energetycznego (dokumentacja techniczna, analizy), firmy związane z transformacją energetyczną (dokumentacja regulacyjna, wnioski UE), lokalne MŚP. OpenMind AI oferuje wdrożenia i szkolenia z uwzględnieniem wymogów sektora energetycznego.",
+      "W Bełchatowie typowe obszary zastosowania AI to firmy podwykonawcze sektora energetycznego (dokumentacja techniczna, analizy), firmy związane z transformacją energetyczną (dokumentacja regulacyjna), lokalne MŚP. OpenMind AI oferuje wdrożenia i szkolenia z uwzględnieniem wymogów sektora energetycznego.",
     lokalneKeywordy: [
       "wdrożenie AI Bełchatów",
       "szkolenia ChatGPT Bełchatów",
@@ -664,7 +664,7 @@ export const lodzkieCities: MiastoData[] = [
       {
         pytanie: "Jak AI może pomóc w transformacji energetycznej Bełchatowa?",
         odpowiedz:
-          "Firmy przechodzące transformację (od węgla do OZE) potrzebują wsparcia w: zarządzaniu zmianą, analizie dokumentacji regulacyjnej (przepisy UE, polityka klimatyczna), obsłudze wniosków o dofinansowanie (Fundusz Sprawiedliwej Transformacji), szkoleniu pracowników w nowych technologiach. AI wspiera wszystkie te obszary, szczególnie analizę dokumentów i generowanie raportów.",
+          "Firmy przechodzące transformację (od węgla do OZE) potrzebują wsparcia w: zarządzaniu zmianą, analizie dokumentacji regulacyjnej (przepisy UE, polityka klimatyczna), szkoleniu pracowników w nowych technologiach. AI wspiera wszystkie te obszary, szczególnie analizę dokumentów i generowanie raportów.",
       },
       {
         pytanie: "Czy firmy energetyczne mogą bezpiecznie używać ChatGPT?",
@@ -675,12 +675,12 @@ export const lodzkieCities: MiastoData[] = [
       en: {
       opisGospodarki: "Bełchatów is a county town in the Łódź Voivodeship, one of the youngest cities in Poland, developed in the 20th century around the Brown Coal Mine and the Bełchatów Power Plant – the largest thermal power plant in Europe. The city's economy is heavily dependent on the energy sector but is undergoing transformation due to plans to phase out coal.",
       branzeKluczowe: ["energy (Bełchatów Power Plant)", "brown coal mining (KWB)", "subcontractors for the energy sector", "energy transformation"],
-      wyzwaniaAI: "In Bełchatów, typical areas for AI application include subcontractors in the energy sector (technical documentation, analysis), companies involved in energy transformation (regulatory documentation, EU applications), and local SMEs. OpenMind AI offers implementations and training tailored to the requirements of the energy sector.",
+      wyzwaniaAI: "In Bełchatów, typical areas for AI application include subcontractors in the energy sector (technical documentation, analysis), companies involved in energy transformation (regulatory documentation), and local SMEs. OpenMind AI offers implementations and training tailored to the requirements of the energy sector.",
       czasDojazdu: "Bełchatów is served from Łódź – travel time is approximately 1 hour. On-site meetings require 1-2 weeks' notice, and implementations are conducted in a hybrid mode.",
       przykladZastosowania: "Example implementation scenario: For a Bełchatów-based subcontractor of the Bełchatów Power Plant, it's possible to implement AI to automate the preparation of tender offers and technical documentation – while adhering to stringent security requirements, using enterprise tools with full data control.",
       faq: [
         { question: "How does AI support energy sector companies in Bełchatów?", answer: "Subcontractors of the Bełchatów Power Plant primarily benefit from: automation of tender offer preparation (very detailed requirements), generation of technical documentation compliant with PGE requirements, analysis of reports, and handling B2B correspondence. Key are enterprise tools with full data control – Azure OpenAI EU or local open-source models." },
-        { question: "How can AI help with Bełchatów's energy transformation?", answer: "Companies undergoing transformation (from coal to RES) need support in: change management, analysis of regulatory documentation (EU regulations, climate policy), handling applications for funding (Just Transition Fund), and training employees in new technologies. AI supports all these areas, especially document analysis and report generation." },
+        { question: "How can AI help with Bełchatów's energy transformation?", answer: "Companies undergoing transformation (from coal to RES) need support in: change management, analysis of regulatory documentation (EU regulations, climate policy), and training employees in new technologies. AI supports all these areas, especially document analysis and report generation." },
         { question: "Can energy companies safely use ChatGPT?", answer: "Public ChatGPT is NOT recommended for sensitive data in the energy sector. For this sector, we recommend: Azure OpenAI in EU West/EU North regions, Claude via AWS Bedrock in Frankfurt, or local open-source models. Public ChatGPT Plus/Teams is only suitable for non-sensitive applications (marketing, external communication)." }
       ],
     },

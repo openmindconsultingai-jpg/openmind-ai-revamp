@@ -134,7 +134,7 @@ export const fundingLanding = {
       },
       {
         q: 'Czy pomożecie zdobyć dofinansowanie?',
-        a: 'Tak. Bezpłatnie sprawdzimy, z jakiego programu i w jakiej wysokości możesz skorzystać, wskażemy właściwy urząd pracy i dopasujemy szkolenie do priorytetu AI. Wniosek składa pracodawca, a o przyznaniu środków decyduje urząd pracy.',
+        a: 'Tak. Jesteśmy w Bazie Usług Rozwojowych (BUR) PARP i pomagamy zdobyć dofinansowanie u operatora lub w urzędzie pracy. Bezpłatnie sprawdzimy, z jakiego programu i w jakiej wysokości możesz skorzystać. Wniosek składa pracodawca, a o przyznaniu środków decyduje operator lub urząd.',
       },
       {
         q: 'Kto nie może skorzystać?',

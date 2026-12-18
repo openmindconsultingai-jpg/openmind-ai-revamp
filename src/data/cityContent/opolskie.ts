@@ -439,9 +439,9 @@ export const opolskieCities: MiastoData[] = [
             "Dla mikrofirmy: ChatGPT (darmowy lub Plus 100 zł/mc) do opisów produktów i komunikacji, Canva (darmowa lub Pro 55 zł/mc) do grafik, darmowe wersje DeepL. Łącznie 0-200 zł/mc pokrywa 80% potrzeb. Ważniejsze od narzędzi jest jednodniowe szkolenie (1-2 tys. zł), żeby wiedzieć jak z nich efektywnie korzystać.",
         },
         {
-          pytanie: "Czy można łączyć wdrożenia AI z dofinansowaniem?",
+          pytanie: "Czy można uzyskać dofinansowanie?",
           odpowiedz:
-            "W województwie opolskim dostępne są programy cyfrowej transformacji MŚP w ramach funduszy europejskich (FENG, programy regionalne). OpenMind AI nie prowadzi aplikowania o dotacje, ale pomagamy klientom przygotować specyfikację techniczną i uzasadnienie biznesowe projektu, które są wykorzystywane we wnioskach przez firmy doradcze.",
+            "Tak, także w Namysłowie. Jesteśmy w Bazie Usług Rozwojowych (BUR) PARP, a szkolenia z dofinansowaniem może prowadzić tylko firma wpisana do BUR. Pomagamy zdobyć dofinansowanie u operatora lub w urzędzie pracy: bezpłatnie sprawdzimy, z jakiego programu możesz skorzystać. O przyznaniu środków decyduje operator lub urząd.",
         },
       ],
         en: {
@@ -453,7 +453,7 @@ export const opolskieCities: MiastoData[] = [
       faq: [
         { question: "How does AI support food companies in Namysłów?", answer: "Food companies primarily benefit from: automatic generation of product descriptions in export languages, creation of labels compliant with requirements of various markets (EU, USA, UK), handling B2B customer inquiries, and analyzing consumer reviews from platforms like Google and Allegro. Typical cost: 400-800 PLN/month + 5-15 thousand PLN for initial implementation." },
         { question: "What AI tools do you recommend for a micro-trading company?", answer: "For a micro-company: ChatGPT (free or Plus 100 PLN/month) for product descriptions and communication, Canva (free or Pro 55 PLN/month) for graphics, free versions of DeepL. In total, 0-200 PLN/month covers 80% of needs. More important than the tools is a one-day training (1-2 thousand PLN) to learn how to use them effectively." },
-        { question: "Can AI implementations be combined with funding?", answer: "In the Opole Voivodeship, programs for digital transformation of SMEs are available under European funds (FENG, regional programs). OpenMind AI does not handle grant applications, but we help clients prepare technical specifications and business justifications for projects, which are then used in applications by consulting firms." }
+        { question: "Can I get funding?", answer: "Yes, also in Namysłów. We are listed in the PARP Development Services Database (BUR), and only a company listed in BUR can deliver funded training. We help you obtain the funding from the operator or the labour office: we will check free of charge which programme you can use. The operator or the office decides whether funding is granted." }
       ],
     },
   },

@@ -154,9 +154,9 @@ export const kujawskoPomorskieCities: MiastoData[] = [
           "Polecamy dwustopniowe podejście. Krok 1: jednodniowe szkolenie dla właściciela i 2-3 kluczowych pracowników (4-6 tys. zł), podczas którego uczymy korzystania z gotowych narzędzi. Krok 2: wsparcie miesięczne (600-1200 zł/mc), podczas którego odpowiadamy na pytania, konfigurujemy konkretne automatyzacje, dostosowujemy narzędzia do procesów firmy.",
       },
       {
-        pytanie: "Czy wdrożenia AI we Włocławku można łączyć z dofinansowaniem?",
+        pytanie: "Czy we Włocławku można uzyskać dofinansowanie?",
         odpowiedz:
-          "W województwie kujawsko-pomorskim dostępne są programy cyfrowej transformacji MŚP w ramach FENG i programów regionalnych. Nie prowadzimy aplikowania o dotacje, ale pomagamy klientom przygotować specyfikację techniczną i uzasadnienie biznesowe projektu, które są wykorzystywane we wnioskach.",
+          "Tak, także we Włocławku. Jesteśmy w Bazie Usług Rozwojowych (BUR) PARP, a szkolenia z dofinansowaniem może prowadzić tylko firma wpisana do BUR. Pomagamy zdobyć dofinansowanie u operatora lub w urzędzie pracy: bezpłatnie sprawdzimy, z jakiego programu możesz skorzystać. O przyznaniu środków decyduje operator lub urząd.",
       },
     ],
       en: {
@@ -168,7 +168,7 @@ export const kujawskoPomorskieCities: MiastoData[] = [
       faq: [
         { question: "Do small businesses in Włocławek need AI?", answer: "Small businesses often benefit most from simple implementations: ChatGPT for customer communication and offers, Canva AI for graphics and posts, Copilot in Excel for data analysis. Costs are PLN 200-500 per month, and time savings are usually 5-15 hours per week for the owner. No technical knowledge is required." },
         { question: "How to start with AI without hiring an IT specialist?", answer: "We recommend a two-step approach. Step 1: a one-day training for the owner and 2-3 key employees (PLN 4,000-6,000), during which we teach how to use ready-made tools. Step 2: monthly support (PLN 600-1,200/month), during which we answer questions, configure specific automations, and adapt tools to the company's processes." },
-        { question: "Can AI implementations in Włocławek be combined with subsidies?", answer: "In the Kuyavian-Pomeranian Voivodeship, digital transformation programs for SMEs are available under FENG and regional programs. We do not handle grant applications, but we help clients prepare technical specifications and business justifications for projects, which are used in applications." }
+        { question: "Can I get funding in Włocławek?", answer: "Yes, also in Włocławek. We are listed in the PARP Development Services Database (BUR), and only a company listed in BUR can deliver funded training. We help you obtain the funding from the operator or the labour office: we will check free of charge which programme you can use. The operator or the office decides whether funding is granted." }
       ],
     },
   },
@@ -498,7 +498,7 @@ export const kujawskoPomorskieCities: MiastoData[] = [
       {
         pytanie: "Czy organizujecie szkolenia dla rolników i właścicieli agroturystyki?",
         odpowiedz:
-          "Tak, prowadzimy dedykowane warsztaty dla sektora rolniczego i agroturystyki. Skupiają się na praktycznych zastosowaniach: marketing, obsługa klienta, dokumentacja. Szkolenia realizujemy zarówno dla pojedynczych gospodarstw, jak i grup (np. organizacje rolnicze, lokalne grupy działania, LGD). Możliwa realizacja z dofinansowaniem KSOW.",
+          "Tak, prowadzimy dedykowane warsztaty dla sektora rolniczego i agroturystyki. Skupiają się na praktycznych zastosowaniach: marketing, obsługa klienta, dokumentacja. Szkolenia realizujemy zarówno dla pojedynczych gospodarstw, jak i grup (np. organizacje rolnicze, lokalne grupy działania, LGD). Jesteśmy w Bazie Usług Rozwojowych (BUR) PARP i pomagamy zdobyć dofinansowanie u operatora lub w urzędzie pracy.",
       },
     ],
       en: {
@@ -510,7 +510,7 @@ export const kujawskoPomorskieCities: MiastoData[] = [
       faq: [
         { question: "How can AI help an agritourism farm?", answer: "Agritourism farms near Nakło primarily benefit from: automated responses to repetitive booking inquiries, generating attractive descriptions for Booking/Airbnb, creating regular social media posts, and translating communication with foreign guests. The cost is 150-300 PLN per month." },
         { question: "Do small retail businesses in Nakło need AI?", answer: "Small retail businesses often see the greatest impact when implementing AI for writing offers, product descriptions for online stores, and communication with suppliers. ChatGPT in its basic (also free) version is often sufficient to start. After 2-3 months, most companies decide on the paid version for better quality and greater capabilities." },
-        { question: "Do you organize training for farmers and agritourism owners?", answer: "Yes, we conduct dedicated workshops for the agricultural and agritourism sector. They focus on practical applications: marketing, customer service, documentation. We conduct training for individual farms as well as groups (e.g., agricultural organizations, local action groups, LAGs). Implementation with KSOW co-financing is possible." }
+        { question: "Do you organize training for farmers and agritourism owners?", answer: "Yes, we conduct dedicated workshops for the agricultural and agritourism sector. They focus on practical applications: marketing, customer service, documentation. We conduct training for individual farms as well as groups (e.g., agricultural organizations, local action groups, LAGs). We are listed in the PARP Development Services Database (BUR) and we help you obtain the funding from the operator or the labour office." }
       ],
     },
   },
