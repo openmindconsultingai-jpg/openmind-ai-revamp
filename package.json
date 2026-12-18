@@ -8,7 +8,7 @@
     "build": "vite build && tsx scripts/prerender.ts",
     "build:dev": "vite build --mode development && tsx scripts/prerender.ts",
     "lint": "eslint .",
-    "test:seo": "tsx --test scripts/seo-validation.test.ts",
+    "test:seo": "tsx --test scripts/seo-validation.test.ts scripts/kfs-funding.test.ts",
     "preview": "vite preview"
   },
   "dependencies": {

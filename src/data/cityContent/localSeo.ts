@@ -28,11 +28,45 @@ interface VoivLike {
   genitiveName: string;
 }
 
-export const cityPageTitle = (city: CityLike): string =>
-  `AI w ${city.locative} – Wdrożenia, Szkolenia i Konsulting Sztucznej Inteligencji | OpenMind AI`;
+const CITY_TITLE_MAX = 65;
+const CITY_DESCRIPTION_MAX = 158;
 
-export const cityPageDescription = (city: CityLike, voivodeship: VoivLike): string =>
-  `Sztuczna inteligencja w ${city.locative}, w województwie ${voivodeship.locativeName}. Wdrożenia AI, szkolenia z ChatGPT, automatyzacja procesów, agencja kreatywna AI. Bezpłatna konsultacja.`;
+export const cityPageTitle = (city: CityLike): string => {
+  const full = `AI w ${city.locative}: szkolenia z dofinansowaniem do 90%, wdrożenia | OpenMind`;
+  const candidates = [
+    full,
+    `AI w ${city.locative}: szkolenia do 90% z KFS i wdrożenia | OpenMind`,
+    `AI w ${city.locative}: szkolenia do 90% z KFS | OpenMind`,
+  ];
+  return candidates.find((title) => title.length <= CITY_TITLE_MAX) ?? candidates[candidates.length - 1];
+};
+
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export const cityPageDescription = (city: CityLike, _voivodeship?: VoivLike): string => {
+  const tail = 'Do 90% dofinansowania z KFS, jesteśmy w BUR. Bezpłatna konsultacja.';
+  const variants = [
+    'ChatGPT, Copilot, automatyzacja procesów, agenci AI',
+    'ChatGPT, Copilot, automatyzacja, agenci AI',
+    'ChatGPT, Copilot, automatyzacja',
+  ].map((topics) => `Szkolenia i wdrożenia AI w ${city.locative}: ${topics}. ${tail}`);
+  return variants.find((text) => text.length <= CITY_DESCRIPTION_MAX) ?? variants[variants.length - 1];
+};
+
+export interface CityFundingSection {
+  heading: string;
+  paragraphs: string[];
+  cta: string;
+}
+
+/** Funding block shown on every city page and mirrored in the static prerender. */
+export const buildCityFundingSection = (city: CityLike): CityFundingSection => ({
+  heading: `Dofinansowanie szkoleń AI w ${city.locative}`,
+  paragraphs: [
+    `Szkolenia AI dla firm z ${city.genitive} można sfinansować z Krajowego Funduszu Szkoleniowego. W priorytetach KFS na 2027 rok sztuczna inteligencja jest wymieniona wprost, a pułap wsparcia to do 90% kosztów dla pracodawców zatrudniających do 9 osób i do 70% dla większych.`,
+    'Wniosek składa pracodawca, elektronicznie, do powiatowego urzędu pracy właściwego dla siedziby firmy. Jesteśmy wpisani do Bazy Usług Rozwojowych PARP, więc spełniamy wymóg stawiany firmom, które prowadzą szkolenia z KFS. Bezpłatnie sprawdzimy, ile możesz dostać.',
+  ],
+  cta: 'Sprawdź, ile dostaniesz',
+});
 
 export const cityPageH1 = (city: CityLike): string =>
   `Sztuczna inteligencja (AI) w ${city.locative}`;

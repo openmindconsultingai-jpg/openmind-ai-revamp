@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+import { FUNDING_PATH } from "@/lib/kfsFunding";
 import DecodeCaption from "@/components/fx/DecodeCaption";
 import { useEffect, useRef, useState } from "react";
 import { noWidows } from "@/lib/typography";
@@ -277,7 +279,9 @@ export default function ScrollVideoHero() {
 
 
   const p = reducedMotion ? 1 : progress;
-  const headlineOpacity = clamp((p - HEADLINE_FROM) / 0.08);
+  // Reduced motion shows the still frame, so the opening offer stays on screen.
+  const introOpacity = reducedMotion ? 1 : clamp(1 - progress / 0.05);
+  const headlineOpacity = reducedMotion ? 0 : clamp((p - HEADLINE_FROM) / 0.08);
   // Zdjęcie bazowe znika dopiero, gdy film jest gotowy i użytkownik ruszył scrollem.
   const posterVisible = reducedMotion ? !ready : !(ready && userScrolled);
 
@@ -326,6 +330,42 @@ export default function ScrollVideoHero() {
           </div>
         )}
 
+        {/* oferta otwierająca: jedyny H1 strony, widoczny od razu, znika po ruszeniu scrolla */}
+        <div
+          className="absolute inset-x-0 bottom-[16vh] z-20 px-4 drop-shadow-[0_3px_10px_hsl(var(--background))] md:bottom-[12vh] md:px-16"
+          style={{
+            opacity: introOpacity,
+            transform: `translateY(${(1 - introOpacity) * -24}px)`,
+            pointerEvents: introOpacity > 0.5 ? "auto" : "none",
+          }}
+        >
+          <p className="mb-4 inline-flex items-center rounded-full border border-primary/60 bg-background/70 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.08em] text-primary sm:text-xs md:px-4">
+            {isPl ? "Nabory KFS 2027 · do 90% dofinansowania" : "KFS 2027 calls · up to 90% funding"}
+          </p>
+          <h1 className="film-caption-title max-w-4xl font-heading text-3xl text-foreground [text-shadow:0_2px_12px_hsl(var(--background)),0_1px_3px_hsl(var(--background))] sm:text-4xl md:text-6xl">
+            <DecodeCaption accentLast active={introOpacity > 0} text={noWidows(
+              isPl
+                ? "Szkolenia AI, za które zapłaci państwo. Nawet 90% z KFS 2027"
+                : "AI training paid for by the state. Up to 90% from KFS 2027"
+            )} />
+          </h1>
+          <p className="mt-3 max-w-2xl text-left text-sm leading-relaxed text-foreground/[.9] [text-shadow:0_2px_10px_hsl(var(--background)),0_1px_2px_hsl(var(--background))] sm:text-base md:mt-4 md:text-lg">
+            {noWidows(
+              isPl
+                ? "Wdrożenia i szkolenia AI dla firm, szkół i urzędów w całej Polsce. Jesteśmy w Bazie Usług Rozwojowych PARP i mamy certyfikat ISO 9001."
+                : "AI implementations and training for companies, schools and public offices across Poland. We are listed in the PARP Development Services Database (BUR) and hold ISO 9001."
+            )}
+          </p>
+          <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-4 md:mt-7">
+            <Link to={FUNDING_PATH} className="fx-button px-5 py-3 font-sans text-sm md:px-7 md:py-4 md:text-base">
+              {isPl ? "Sprawdź swoje dofinansowanie" : "Check your funding"}
+            </Link>
+            <a href="/contact#contact" className="film-caption-link inline-block pb-1 text-[10px] sm:text-xs md:text-sm">
+              {isPl ? "POROZMAWIAJMY O TWOJEJ FIRMIE →" : "LET'S TALK ABOUT YOUR BUSINESS →"}
+            </a>
+          </div>
+        </div>
+
         {/* podpisy usług */}
         {captions.map((c) => {
           const fadeIn = clamp((p - c.from) / 0.03);
@@ -368,13 +408,13 @@ export default function ScrollVideoHero() {
             pointerEvents: headlineOpacity > 0.5 ? "auto" : "none",
           }}
         >
-          <h1 className="film-caption-title max-w-4xl hyphens-auto font-heading text-3xl text-foreground sm:text-4xl md:text-6xl">
+          <p className="film-caption-title max-w-4xl hyphens-auto font-heading text-3xl text-foreground sm:text-4xl md:text-6xl">
             <DecodeCaption accentLast active={headlineOpacity > 0} text={noWidows(
               isPl
                 ? "Wdrożenia AI dla firm, które działają, kiedy Ty odpoczywasz"
                 : "AI implementations for companies that keep working while you rest"
             )} />
-          </h1>
+          </p>
           <p className="mt-3 max-w-2xl text-left text-sm leading-relaxed text-foreground/[.85] sm:text-base md:mt-4 md:text-lg">
             <DecodeCaption active={headlineOpacity > 0} text={noWidows(
               isPl
@@ -382,6 +422,12 @@ export default function ScrollVideoHero() {
                 : "AI training, audits and automation for companies, public offices and schools across Poland. From the first conversation to a process that runs without you."
             )} />
           </p>
+          <Link
+            to={FUNDING_PATH}
+            className="film-caption-link mr-6 mt-6 inline-block pb-1 text-[10px] sm:text-xs md:mt-8 md:text-sm"
+          >
+            <DecodeCaption active={headlineOpacity > 0} text={isPl ? "SPRAWDŹ SWOJE DOFINANSOWANIE →" : "CHECK YOUR FUNDING →"} />
+          </Link>
           <a
             href="/contact#contact"
             className="film-caption-link mt-6 inline-block pb-1 text-[10px] sm:text-xs md:mt-8 md:text-sm"

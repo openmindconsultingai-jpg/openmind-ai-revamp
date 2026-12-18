@@ -12,6 +12,8 @@ import { validateSeoOutput } from './seo-validation';
 import { renderSitemap, renderSitemapIndex, sitemapEntries } from './sitemap';
 import { buildNewsPage, fetchPublishedNews, type PublishedNews } from './news-prerender';
 import { fundingBannerPrerender } from './funding-banner-prerender';
+import { fundingLandingMeta, kfsTrainingBoxPrerender, cityFundingPrerender } from './funding-landing-prerender';
+import { FUNDING_PATH } from '../src/lib/kfsFunding';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { voivodeships } from '../src/data/voivodeships';
@@ -87,10 +89,10 @@ function serviceLd(name: string, description: string, url: string, serviceType: 
 
 const STATIC_META: Record<string, Meta> = {
   '/': {
-    title: 'OpenMind AI Consulting — Wdrożenia AI, szkolenia i konsulting dla firm i szkół w Polsce',
-    description: 'OpenMind AI — polski lider wdrożeń sztucznej inteligencji dla firm, agencji i szkół. Konsulting, szkolenia AI i automatyzacja. Bezpłatne konsultacje.',
-    h1: 'OpenMind AI Consulting',
-    body: '<p>Wdrażamy sztuczną inteligencję, automatyzujemy procesy i prowadzimy praktyczne szkolenia AI dla organizacji w całej Polsce.</p>',
+    title: 'Szkolenia AI z dofinansowaniem do 90% i wdrożenia AI | OpenMind',
+    description: 'Szkolenia AI z dofinansowaniem KFS do 90% i wdrożenia AI dla firm. Jesteśmy w BUR PARP, mamy ISO 9001. Umów bezpłatną konsultację.',
+    h1: 'Szkolenia AI, za które zapłaci państwo. Nawet 90% z KFS 2027',
+    body: `<p><strong>Nabory KFS 2027 · do 90% dofinansowania</strong></p><p>Wdrożenia i szkolenia AI dla firm, szkół i urzędów w całej Polsce. Jesteśmy w Bazie Usług Rozwojowych PARP i mamy certyfikat ISO 9001.</p><p><a href="${FUNDING_PATH}">Sprawdź swoje dofinansowanie</a> <a href="/contact">Porozmawiajmy o Twojej firmie</a></p>`,
   },
   '/services': {
     title: 'Usługi AI – Konsulting, Szkolenia, Wdrożenia, Automatyzacja | OpenMind AI',
@@ -147,8 +149,8 @@ const STATIC_META: Record<string, Meta> = {
     jsonLd: serviceLd('Konsulting AI', 'Strategiczne doradztwo w obszarze sztucznej inteligencji: audyt, dobór narzędzi, mapa wdrożeń, ROI.', `${SITE}/services/konsulting-ai`, 'AI Consulting'),
   },
   '/services/szkolenia-ai': {
-    title: 'Szkolenia AI dla firm i pracowników – ChatGPT, Claude, Copilot | OpenMind AI',
-    description: 'Praktyczne szkolenia AI dla firm i pracowników: ChatGPT, Claude, Copilot, Gemini, automatyzacja, prompt engineering. Online i stacjonarnie w całej Polsce.',
+    title: 'Szkolenia AI dla firm i pracowników - do 90% z KFS | OpenMind',
+    description: 'Praktyczne szkolenia AI dla firm: ChatGPT, Claude, Copilot, automatyzacja. Do 90% dofinansowania z KFS, jesteśmy w BUR. Online i stacjonarnie.',
     h1: 'Szkolenia AI – praktyczne warsztaty ze sztucznej inteligencji',
     body: `<p>Szkolenia AI OpenMind to praktyczne, warsztatowe programy edukacyjne dedykowane firmom, agencjom, instytucjom i zespołom, które chcą realnie zwiększyć produktywność dzięki sztucznej inteligencji. W odróżnieniu od szkoleń teoretycznych skupiamy się na konkretnych przepływach pracy, gotowych promptach i mierzalnych oszczędnościach czasu.</p>
 <h2>Programy szkoleniowe</h2>
@@ -444,7 +446,7 @@ STATIC_META['/lokalizacje'] = {
   title: 'Lokalizacje usług AI w Polsce | OpenMind AI',
   description: 'Wdrożenia, konsulting i szkolenia AI w 192 miastach i 16 województwach Polski. Znajdź lokalną stronę usług OpenMind AI.',
   h1: 'Usługi AI w 192 miastach Polski',
-  body: `<p>Wybierz województwo lub miasto, aby sprawdzić lokalną ofertę wdrożeń, konsultingu, automatyzacji i szkoleń AI.</p>${locationsHubBody()}`,
+  body: `<p>Wybierz województwo lub miasto, aby sprawdzić lokalną ofertę wdrożeń, konsultingu, automatyzacji i szkoleń AI.</p><p>Szkolenia AI w każdym z tych miast można sfinansować nawet w 90% z Krajowego Funduszu Szkoleniowego. <a href="${FUNDING_PATH}">Sprawdź szkolenia AI z dofinansowaniem</a>.</p>${locationsHubBody()}`,
   jsonLd: {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
@@ -452,6 +454,9 @@ STATIC_META['/lokalizacje'] = {
     url: `${SITE}/lokalizacje`,
   },
 };
+
+const fundingPage = fundingLandingMeta();
+STATIC_META[fundingPage.route] = fundingPage.meta;
 
 const blogHub = STATIC_META['/blog'];
 if (blogHub) {
@@ -717,6 +722,8 @@ function cityMeta(voivSlug: string, citySlug: string): Meta | null {
     body = `<p>OpenMind AI świadczy usługi wdrożeń, szkoleń i konsultingu sztucznej inteligencji w ${esc(c.locative)} w województwie ${esc(v.locativeName)}. Pomagamy lokalnym firmom wdrażać ChatGPT, automatyzować procesy oraz tworzyć materiały reklamowe z generatywną AI.</p>`;
   }
 
+  body += cityFundingPrerender(c);
+
   body += seoSections
     .map(
       (s) =>
@@ -890,11 +897,12 @@ function buildHtml(routePath: string, meta: Meta): string {
     `      ${fundingBannerPrerender(routePath)}\n` +
     (article
       ? `      <article class="prerender-news"><h1>${esc(meta.h1)}</h1>\n${meta.body}\n</article>\n`
-      : `      <h1>${meta.h1}</h1>\n      ${meta.body}\n`) +
+      : `      <h1>${meta.h1}</h1>\n      ${kfsTrainingBoxPrerender(routePath)}\n      ${meta.body}\n`) +
     `      ${staticCrawlLinks(routePath)}\n` +
     `      <footer><nav aria-label="Główna nawigacja SEO">\n` +
     `        <a href="/">Strona główna</a>\n` +
     `        <a href="/services">Usługi AI</a>\n` +
+    `        <a href="${FUNDING_PATH}">Szkolenia AI z dofinansowaniem</a>\n` +
     `        <a href="/about">O nas</a>\n` +
     `        <a href="/blog">Blog</a>\n` +
     `        <a href="/contact">Kontakt</a>\n` +
@@ -993,6 +1001,7 @@ OpenMind AI Consulting — polski lider wdrożeń sztucznej inteligencji dla fir
 - Wszystkie usługi: ${SITE}/services
 - Konsulting AI: ${SITE}/services/konsulting-ai
 - Szkolenia AI: ${SITE}/services/szkolenia-ai
+- Szkolenia AI z dofinansowaniem KFS 2027 (do 90%): ${SITE}${FUNDING_PATH}
 - Automatyzacja AI: ${SITE}/services/automatyzacja-ai
 - Agencja kreatywna AI: ${SITE}/services/agencja-kreatywna-ai
 - AI dla szkół: ${SITE}/services/ai-dla-szkol

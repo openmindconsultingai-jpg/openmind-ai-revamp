@@ -6,6 +6,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from 'react-helmet-async';
 import { RETIRED_ADVISOR } from '@/lib/seoUrls';
+import { FUNDING_PATH } from '@/lib/kfsFunding';
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import { VideoProvider } from "@/contexts/VideoContext";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -27,6 +28,7 @@ const PrivacyPage = lazy(() => import("./pages/Privacy"));
 const VoivodeshipDetail = lazy(() => import("./pages/VoivodeshipDetail"));
 const CityDetail = lazy(() => import("./pages/CityDetail"));
 const LocationsPage = lazy(() => import("./pages/Locations"));
+const FundingLandingPage = lazy(() => import("./pages/FundingLanding"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const queryClient = new QueryClient();
@@ -102,6 +104,8 @@ const App = () => (
 
             {/* Services hub */}
             <Route path="/services" element={wrap(<ServicesHubPage />)} />
+
+            <Route path={FUNDING_PATH} element={wrap(<FundingLandingPage />)} />
 
             {/* 9 flat SEO landing pages (clean URLs) */}
             {SERVICE_SLUGS.map((slug) => (

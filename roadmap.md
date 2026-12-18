@@ -37,3 +37,12 @@
 - [x] Pełny build z kontrolą SEO (kod 0, 400 stron, 399 przekierowań); strony, przekierowania i mapy witryny sprawdzone; bez publikacji.
 
 2026-12-03: zróżnicowane daty publikacji 3 najnowszych aktualności (rebuild prerenderu)
+
+# Szkolenia AI z dofinansowaniem KFS 2027 (2026-12-18)
+- [x] Landing /szkolenia-ai-z-dofinansowaniem z kalkulatorem, FAQ i JSON-LD; link w menu i stopce.
+- [x] Hero strony głównej (H1, badge, CTA) oraz title/description.
+- [x] Pasek ogłoszeń KFS na całej stronie.
+- [x] Strony miast: nowy title/description i sekcja o dofinansowaniu.
+- [x] Strony szkoleń: title/description i box KFS pod hero.
+- [x] Aktualność kfs-2027-szkolenia-ai-dofinansowanie z okładką.
+- [x] Prerender, mapy strony, build i kontrola SEO; bez publikacji.

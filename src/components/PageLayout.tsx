@@ -78,7 +78,7 @@ const PageLayout = memo(({ children }: PageLayoutProps) => {
       <ParticleBackground />
       <FloatingNav />
       
-      <main className="relative z-10">
+      <main className="relative z-10" style={{ paddingTop: 'var(--announcement-height, 0px)' }}>
         {children}
       </main>
       

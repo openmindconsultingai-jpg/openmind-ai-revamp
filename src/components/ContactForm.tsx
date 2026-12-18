@@ -11,6 +11,8 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { supabase } from '@/integrations/supabase/client';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useRecaptcha } from '@/hooks/useRecaptcha';
+import { useSearchParams } from 'react-router-dom';
+import { FUNDING_TOPIC } from '@/lib/kfsFunding';
 
 const getContactSchema = (language: 'pl' | 'en') => z.object({
   name: z.string()
@@ -40,6 +42,9 @@ const ContactForm = () => {
   const { toast } = useToast();
   const { language, t } = useLanguage();
   const { getToken } = useRecaptcha();
+  const [searchParams] = useSearchParams();
+  // Visitors from the funding page arrive with the topic already filled in.
+  const fundingTopic = searchParams.get('temat') === FUNDING_TOPIC;
   
   const contactSchema = getContactSchema(language);
   type ContactFormData = z.infer<typeof contactSchema>;
@@ -52,7 +57,14 @@ const ContactForm = () => {
     setValue,
     watch
   } = useForm<ContactFormData>({
-    resolver: zodResolver(contactSchema)
+    resolver: zodResolver(contactSchema),
+    defaultValues: fundingTopic
+      ? {
+          message: language === 'pl'
+            ? 'Temat: dofinansowanie szkolenia AI (KFS / BUR). Proszę o sprawdzenie, ile mogę dostać. Liczba osób: , wielkość firmy: , siedziba (powiat): .'
+            : 'Topic: funding for AI training (KFS / BUR). Please check how much I can get. Number of people: , company size: , company seat (district): .',
+        }
+      : undefined,
   });
 
   const privacyAccepted = watch('privacy');

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { servicesList, INDUSTRY_TRAINING_SLUGS } from '@/data/services';
 import RecaptchaNotice from '@/components/RecaptchaNotice';
+import { FUNDING_PATH } from '@/lib/kfsFunding';
 
 
 const Footer = () => {
@@ -28,6 +29,12 @@ const Footer = () => {
                 className="inline-block font-sans text-sm font-semibold text-primary hover:text-primary/80 transition-colors"
               >
                 Zobacz wszystkie →
+              </Link>
+              <Link
+                to={FUNDING_PATH}
+                className="mt-3 block font-sans text-sm font-semibold text-primary hover:text-primary/80 transition-colors"
+              >
+                Szkolenia AI z dofinansowaniem do 90% →
               </Link>
             </div>
             <div>
@@ -72,7 +79,13 @@ const Footer = () => {
           <p className="font-sans text-sm text-muted-foreground text-center md:text-left">
             © {new Date().getFullYear()} OpenMind AI Consulting. {t('footer.rights')}
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <Link
+              to={FUNDING_PATH}
+              className="font-sans text-sm text-muted-foreground hover:text-primary transition-colors"
+            >
+              {language === 'pl' ? 'Dofinansowanie szkoleń' : 'Training funding'}
+            </Link>
             <Link
               to="/lokalizacje"
               className="font-sans text-sm text-muted-foreground hover:text-primary transition-colors"

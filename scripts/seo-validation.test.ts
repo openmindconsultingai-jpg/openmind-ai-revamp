@@ -51,11 +51,13 @@ test('both retired advisor aliases are excluded, but the consultations page is n
   assert.throws(() => assertRetiredAdvisorRedirect('<link rel="canonical" href="https://www.openmindai.pl/ai-advisor">'), /Canonical mismatch/);
 });
 
-test('main sitemap dates record the redesign; blog and cities retain their previous dates', () => {
+test('sitemap dates record content revisions: funding update for home and cities, blog unchanged', () => {
   const dateFor = (file: string, loc: string) => sitemapEntries(fs.readFileSync(`public/sitemap-${file}.xml`, 'utf8')).find(entry => entry.loc === pageUrl(loc))?.lastmod;
-  assert.equal(dateFor('main', '/'), '2026-11-19');
+  assert.equal(dateFor('main', '/'), '2026-12-18');
+  assert.equal(dateFor('main', '/szkolenia-ai-z-dofinansowaniem'), '2026-12-18');
+  assert.equal(dateFor('main', '/about'), '2026-11-19');
   assert.equal(dateFor('blog', '/blog/73'), '2026-11-10');
-  assert.equal(dateFor('cities', '/gdzie-dzialamy/opolskie/nysa'), '2026-11-10');
+  assert.equal(dateFor('cities', '/gdzie-dzialamy/opolskie/nysa'), '2026-12-18');
 });
 
 test('each index date comes from the newest date in its own child sitemap', () => {

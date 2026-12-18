@@ -15,6 +15,7 @@ import zakladanieFirmy from './zakladanie-firmy-z-ai.json';
 import hub from './services-hub.json';
 import { INDUSTRY_TRAINING_ENTRIES } from './industry-trainings';
 import { normalizeStructuredUrls } from '../../lib/seoUrls';
+import { isKfsTrainingSlug, withKfsTitle, withKfsDescription } from '../../lib/kfsFunding';
 
 export interface ProtoSub {
   h3: string;
@@ -163,6 +164,16 @@ for (const e of INDUSTRY_TRAINING_ENTRIES) {
 
 /** Slugs of the 9 industry-specific training pages (for hub grid, footer, sitemap). */
 export const INDUSTRY_TRAINING_SLUGS = INDUSTRY_TRAINING_ENTRIES.map((e) => e.slug);
+
+// Training pages promise KFS funding in the search result title and description.
+for (const entry of Object.values(services)) {
+  if (!isKfsTrainingSlug(entry.slug)) continue;
+  entry.data = {
+    ...entry.data,
+    title: withKfsTitle(entry.slug, entry.data.title),
+    description: withKfsDescription(entry.data.description),
+  };
+}
 
 for (const entry of Object.values(services)) entry.data = normalizeStructuredUrls(entry.data);
 export const servicesList: ServiceEntry[] = Object.values(services);

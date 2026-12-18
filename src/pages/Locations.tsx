@@ -4,6 +4,7 @@ import Footer from '@/components/Footer';
 import PageLayout from '@/components/PageLayout';
 import { voivodeships } from '@/data/voivodeships';
 import usePageMeta from '@/hooks/usePageMeta';
+import { FUNDING_PATH } from '@/lib/kfsFunding';
 
 const Locations = () => {
   usePageMeta({
@@ -24,6 +25,14 @@ const Locations = () => {
           <p className="mt-6 font-sans text-base leading-relaxed text-muted-foreground md:text-lg">
             Wybierz województwo lub miasto, aby sprawdzić lokalną ofertę wdrożeń,
             konsultingu, automatyzacji i szkoleń AI.
+          </p>
+          <p className="mt-4 font-sans text-base leading-relaxed text-muted-foreground md:text-lg">
+            Szkolenia AI w każdym z tych miast można sfinansować nawet w 90% z Krajowego
+            Funduszu Szkoleniowego.{' '}
+            <Link to={FUNDING_PATH} className="font-semibold text-primary hover:underline">
+              Sprawdź szkolenia AI z dofinansowaniem
+            </Link>
+            .
           </p>
         </header>
 

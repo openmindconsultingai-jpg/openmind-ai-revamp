@@ -8,3 +8,4 @@
 - Source static sitemap dates from recorded content revisions and news dates from publication; derive index dates from generated child maps so rebuilds alone never refresh dates.
 - Use the shared retired-advisor mapping for runtime and prerender redirects; validate that neither alias remains discoverable.
 - Keep Signal effects scoped to opted-in elements; reuse the shared decoder, accent boundary, and existing caption activation signals so film timing and copy stay independent of the effect.
+- Keep KFS funding rates, paths and title/description rules in `src/lib/kfsFunding.ts` and landing copy in `src/data/fundingLanding.ts`; the React pages and the prerender both read them so funding claims never diverge.

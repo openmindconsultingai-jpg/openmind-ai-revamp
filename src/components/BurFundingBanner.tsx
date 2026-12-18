@@ -6,6 +6,7 @@ import {
 } from '@/lib/fundingBanner';
 import { noWidows } from '@/lib/typography';
 import burLogo from '@/assets/parp-bur-light.png.asset.json';
+import { FUNDING_PATH } from '@/lib/kfsFunding';
 
 interface BurFundingBannerProps {
   city?: FundingBannerCity;
@@ -52,7 +53,7 @@ const BurFundingBanner = ({ city }: BurFundingBannerProps) => {
 
         <div className="flex flex-col gap-2 min-[420px]:flex-row lg:col-span-2 xl:col-span-1 xl:w-40 xl:flex-col">
           <Link
-            to="/contact"
+            to={FUNDING_PATH}
             className="fx-button px-4 py-2 text-center font-sans text-xs whitespace-nowrap"
           >
             {copy.primaryCta}

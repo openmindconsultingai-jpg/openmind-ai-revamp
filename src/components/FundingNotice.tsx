@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { hasFundingBanner } from '@/lib/fundingBanner';
+import { FUNDING_PATH } from '@/lib/kfsFunding';
 import openmindLogo from '@/assets/openmind-logo-nobg.webp';
 import burLogo from '@/assets/parp-bur-light.png.asset.json';
 
@@ -12,7 +13,7 @@ const FundingNotice = () => {
   const { language } = useLanguage();
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
-  const inlineBannerVisible = hasFundingBanner(pathname);
+  const inlineBannerVisible = hasFundingBanner(pathname) || pathname.replace(/\/+$/, '') === FUNDING_PATH;
 
   useEffect(() => {
     if (inlineBannerVisible || sessionStorage.getItem(STORAGE_KEY)) return;
@@ -58,7 +59,7 @@ const FundingNotice = () => {
       </p>
       <div className="mt-4 flex flex-wrap gap-3">
         <Link
-          to="/contact#contact"
+          to={FUNDING_PATH}
           onClick={close}
           className="fx-button px-5 py-2 text-sm"
         >

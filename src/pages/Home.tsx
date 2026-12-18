@@ -41,20 +41,20 @@ const Home = () => {
 
   usePageMeta({
     title: language === 'pl'
-      ? 'Wdrożenia AI dla firm | Szkolenia i automatyzacja | OpenMind'
+      ? 'Szkolenia AI z dofinansowaniem do 90% i wdrożenia AI | OpenMind'
       : 'OpenMind AI Consulting — AI Implementation, Training & Consulting for Businesses and Schools in Poland',
     description: language === 'pl'
-      ? 'Wdrażamy AI w firmach, urzędach i szkołach w całej Polsce: szkolenia, audyty, automatyzacja i asystenci AI na Twoich danych. Firma działa, Ty odpoczywasz.'
+      ? 'Szkolenia AI z dofinansowaniem KFS do 90% i wdrożenia AI dla firm. Jesteśmy w BUR PARP, mamy ISO 9001. Umów bezpłatną konsultację.'
       : 'OpenMind AI — Polish leader in AI implementation for businesses, agencies and schools. Consulting, AI training and automation. Free consultations.',
     keywords: language === 'pl'
       ? 'wdrożenia AI, szkolenia AI, konsulting AI, sztuczna inteligencja, automatyzacja procesów, ChatGPT, Claude, Gemini, Copilot, AI dla firm, AI dla szkół, OpenMind AI, Polska'
       : 'AI implementation, AI training, AI consulting, artificial intelligence, process automation, ChatGPT, Claude, Gemini, Copilot, AI for business, AI for schools, OpenMind AI, Poland',
     path: '/',
     ogTitle: language === 'pl'
-      ? 'Wdrożenia AI dla firm, które działają, kiedy Ty odpoczywasz | OpenMind'
+      ? 'Szkolenia AI z dofinansowaniem do 90% i wdrożenia AI | OpenMind'
       : 'OpenMind AI Consulting — AI Implementation for Businesses and Schools in Poland',
     ogDescription: language === 'pl'
-      ? 'Wdrażamy AI w firmach, urzędach i szkołach w całej Polsce: szkolenia, audyty, automatyzacja i asystenci AI na Twoich danych. Firma działa, Ty odpoczywasz.'
+      ? 'Szkolenia AI z dofinansowaniem KFS do 90% i wdrożenia AI dla firm. Jesteśmy w BUR PARP, mamy ISO 9001. Umów bezpłatną konsultację.'
       : 'Polish leader in AI implementation. Consulting, AI training with ChatGPT, Claude, Copilot, Gemini. First consultations free.',
     jsonLd,
   });

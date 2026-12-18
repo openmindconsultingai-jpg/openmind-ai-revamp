@@ -23,6 +23,7 @@ import {
   type ServiceEntry,
 } from '@/data/services';
 import { voivodeships } from '@/data/voivodeships';
+import { FUNDING_PATH, KFS_TRAINING_BOX, isKfsTrainingSlug } from '@/lib/kfsFunding';
 
 /** Normalize a voivodeship display name for matching (strip "Woj." / accents / case). */
 const normVoiv = (s: string) =>
@@ -171,6 +172,25 @@ const ServiceLandingPage = ({ slugOverride }: Props) => {
               </Button>
             </Link>
           </div>
+          {isKfsTrainingSlug(safe.slug) && (
+            <aside
+              data-kfs-box
+              aria-label="Dofinansowanie z KFS"
+              className="mx-auto mt-8 flex max-w-3xl flex-col items-start gap-3 rounded-md border border-primary/40 bg-primary/5 p-4 text-left sm:flex-row sm:items-center sm:justify-between sm:gap-5 sm:p-5"
+            >
+              <div>
+                <p className="font-heading text-base font-semibold text-foreground md:text-lg">
+                  {KFS_TRAINING_BOX.heading}
+                </p>
+                <p className="mt-1 font-sans text-xs leading-relaxed text-muted-foreground md:text-sm" style={justify}>
+                  {KFS_TRAINING_BOX.body}
+                </p>
+              </div>
+              <Link to={FUNDING_PATH} className="fx-button shrink-0 whitespace-nowrap px-4 py-2 font-sans text-sm">
+                {KFS_TRAINING_BOX.cta}
+              </Link>
+            </aside>
+          )}
         </section>
 
         {/* Industry categories grid — only on /szkolenia-ai */}

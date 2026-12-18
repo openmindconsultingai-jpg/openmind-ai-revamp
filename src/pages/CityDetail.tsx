@@ -13,12 +13,14 @@ import { findCityContent } from '@/data/cityContent';
 import {
   buildCitySeoSections,
   buildCitySeoFaq,
+  buildCityFundingSection,
   cityPageTitle,
   cityPageDescription,
   cityPageH1,
 } from '@/data/cityContent/localSeo';
 import usePageMeta from '@/hooks/usePageMeta';
 import useCanonical from '@/hooks/useCanonical';
+import { FUNDING_PATH } from '@/lib/kfsFunding';
 import {
   Accordion,
   AccordionContent,
@@ -99,7 +101,7 @@ const CityDetail = () => {
       name: f.pytanie,
       acceptedAnswer: { '@type': 'Answer', text: f.odpowiedz },
     }));
-    const dateModified = '2026-11-10';
+    const dateModified = '2026-12-18';
     return {
       '@context': 'https://schema.org',
       '@graph': [
@@ -159,6 +161,7 @@ const CityDetail = () => {
   });
 
   if (!result) return <Navigate to="/" replace />;
+  const funding = buildCityFundingSection(city!);
 
   const heading = language === 'pl'
     ? cityPageH1(city!)
@@ -309,6 +312,32 @@ const CityDetail = () => {
                 </>
               )}
             </div>
+
+            {/* Funding section — mirrored in the static prerender */}
+            <section
+              data-city-funding
+              className="mb-14 rounded-xl border border-primary/30 bg-primary/5 p-6 md:mb-20 md:p-8"
+            >
+              <h2 className="font-heading h-section-long mb-4 text-foreground">
+                <DecodeText text={language === 'pl' ? funding.heading : `Funding for AI training in ${city!.name}`} />
+              </h2>
+              <div className="space-y-4">
+                {(language === 'pl'
+                  ? funding.paragraphs
+                  : [
+                      `AI training for companies in ${city!.name} can be funded from the National Training Fund (KFS). AI is named directly in the KFS priorities for 2027, and the ceiling is up to 90% of costs for employers with up to 9 people and up to 70% for larger ones.`,
+                      'The employer files the application online with the district labour office for the company seat. We are listed in the PARP Development Services Database (BUR), which is required of KFS training providers. We will check free of charge how much you can get.',
+                    ]
+                ).map((paragraph, index) => (
+                  <p key={index} className="fx-reveal max-w-3xl text-base leading-relaxed text-muted-foreground hyphens-auto sm:text-lg">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+              <Link to={FUNDING_PATH} className="fx-button mt-6 inline-block px-6 py-3 font-sans text-sm">
+                {language === 'pl' ? funding.cta : 'Check how much you can get'}
+              </Link>
+            </section>
 
             {/* Localized SEO sections (PL) — mirrored in the static prerender */}
             {seoSections.length > 0 && (

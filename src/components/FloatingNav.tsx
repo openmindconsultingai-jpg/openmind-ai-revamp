@@ -5,6 +5,8 @@ import { Menu, X } from 'lucide-react';
 import openmindLogo from '@/assets/openmind-logo-nobg.webp';
 import isoLogo from '@/assets/iso9001-teal.png.asset.json';
 import burLogo from '@/assets/parp-bur-light.png.asset.json';
+import AnnouncementBar from '@/components/AnnouncementBar';
+import { FUNDING_PATH } from '@/lib/kfsFunding';
 
 const FloatingNav = memo(() => {
   const { language, setLanguage, t } = useLanguage();
@@ -57,6 +59,7 @@ const FloatingNav = memo(() => {
   const navItems = [
     { path: '/', label: t('nav.home'), prefetch: () => import('@/pages/Home') },
     { path: '/services', label: t('nav.services'), prefetch: () => import('@/pages/ServicesHubPage') },
+    { path: FUNDING_PATH, label: t('nav.funding'), prefetch: () => import('@/pages/FundingLanding') },
     { path: '/aktualnosci', label: t('nav.news'), prefetch: () => import('@/pages/News') },
     { path: '/about', label: t('nav.about'), prefetch: () => import('@/pages/About') },
     { path: '/blog', label: t('nav.blog'), prefetch: () => import('@/pages/Blog') },
@@ -110,6 +113,7 @@ const FloatingNav = memo(() => {
           transform: hidden ? 'translateY(-110%)' : 'translateY(0)',
         }}
       >
+        <AnnouncementBar />
         {/* Brand glow line */}
         <div
           aria-hidden
