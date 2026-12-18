@@ -11,11 +11,11 @@ export const KFS_SOURCE_URL = 'https://psz.praca.gov.pl/kfs-2027';
 export const fundingLanding = {
   title: 'Szkolenia AI z dofinansowaniem KFS 2027 - do 90% | OpenMind AI',
   description:
-    'Szkolenia AI z dofinansowaniem KFS 2027: do 90% kosztów. Jesteśmy w BUR, pomożemy z wnioskiem do urzędu pracy. Sprawdź bezpłatnie, ile dostaniesz.',
+    'Szkolenia AI z dofinansowaniem KFS 2027: do 90% kosztów. Jesteśmy w BUR, pomożemy Ci zdobyć dofinansowanie. Sprawdź bezpłatnie, ile dostaniesz.',
   badge: 'Nabory KFS 2027 · do 90% dofinansowania',
   h1: 'Szkolenia AI dla Twojego zespołu. Nawet 90% kosztów pokryje KFS',
   lead:
-    'Ruszają nabory do Krajowego Funduszu Szkoleniowego na 2027 rok, a sztuczna inteligencja jest wprost wymieniona w priorytetach ministra. Jesteśmy wpisani do Bazy Usług Rozwojowych PARP, więc spełniamy wymóg formalny wobec firm, które prowadzą szkolenia z KFS. Bezpłatnie sprawdzimy, ile możesz dostać, i przeprowadzimy Cię przez wniosek krok po kroku.',
+    'Ruszają nabory do Krajowego Funduszu Szkoleniowego na 2027 rok, a sztuczna inteligencja jest wprost wymieniona w priorytetach ministra. Jesteśmy wpisani do Bazy Usług Rozwojowych PARP, więc spełniamy wymóg formalny wobec firm, które prowadzą szkolenia z KFS. Bezpłatnie sprawdzimy, ile możesz dostać, i pomożemy Ci zdobyć dofinansowanie.',
   primaryCta: 'Sprawdź, ile dostaniesz',
   callCta: 'Zadzwoń',
   calculator: {
@@ -67,7 +67,7 @@ export const fundingLanding = {
       {
         title: 'Złóż wniosek przez konto praca.gov.pl',
         text:
-          'Wniosek składa pracodawca, elektronicznie, do urzędu pracy właściwego dla siedziby firmy. Przygotujemy program, wycenę i informacje potrzebne do wniosku.',
+          'Wniosek składa pracodawca, elektronicznie, do urzędu pracy właściwego dla siedziby firmy. Pomożemy Ci zdobyć dofinansowanie i wskażemy szkolenie zgodne z priorytetem AI.',
       },
       {
         title: 'Podpisz umowę i zrealizuj szkolenie',
@@ -147,8 +147,8 @@ export const fundingLanding = {
         a: 'Nie. Szkolenie musi się odbyć po podpisaniu umowy z urzędem pracy.',
       },
       {
-        q: 'Czy pomożecie z wnioskiem?',
-        a: 'Tak. Bezpłatnie sprawdzimy, ile możesz dostać, dobierzemy szkolenie do priorytetu AI oraz przygotujemy program i wycenę do wniosku. Wniosek składa pracodawca ze swojego konta praca.gov.pl, a my przeprowadzimy Cię przez kolejne kroki.',
+        q: 'Czy pomożecie zdobyć dofinansowanie?',
+        a: 'Tak. Bezpłatnie sprawdzimy, z jakiego programu i w jakiej wysokości możesz skorzystać, wskażemy szkolenie zgodne z priorytetem AI i jako firma wpisana do BUR zrealizujemy je. Sam wniosek składa pracodawca do urzędu pracy.',
       },
     ],
   },
